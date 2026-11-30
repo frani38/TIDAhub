@@ -233,6 +233,15 @@ window.MYWEB_DATA = {
   // Formato reciente: titular + imagen de portada del artículo (ancho del bloque). `text` opcional (búsqueda / respaldo).
   news: [
     {
+      publishedAt: "2026-11-30T09:05",
+      title:
+        "Cuidado con los fondos de pantalla en Windows 11: pueden esconder malware y hasta leer tus correos",
+      text: "Bitdefender documenta la campaña SYS010 (activa al menos desde octubre): anuncios en Meta que imitan Lively Wallpapers o Wallpaper Engine entregan fondos animados reales junto a un infostealer. El malware insiste en UAC para obtener admin, fuerza extensiones en Chrome/Edge/Firefox, roba cookies de sesión y puede leer y borrar correos de Gmail y Outlook. Evitar descargas por anuncios y desconfiar de apps que pidan permisos de administrador sin motivo claro.",
+      image:
+        "https://imagenes.computerhoy.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/28/6b0ad413b078c9-10913291.jpeg",
+      url: "https://computerhoy.20minutos.es/ciberseguridad/cuidado-con-los-fondos-pantalla-windows-11-pueden-esconder-malware-hasta-leer-tus-correos_7067038_0.html",
+    },
+    {
       publishedAt: "2026-11-30T09:00",
       title:
         "Euro-Office, la alternativa europea a Microsoft Office, se enfrenta a ONLYOFFICE por utilizar su tecnología",
