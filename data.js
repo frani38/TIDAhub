@@ -233,6 +233,15 @@ window.MYWEB_DATA = {
   // Formato reciente: titular + imagen de portada del artículo (ancho del bloque). `text` opcional (búsqueda / respaldo).
   news: [
     {
+      publishedAt: "2026-11-30T08:45",
+      title:
+        "El navegador Orion para Linux y Windows ya es oficialmente de código abierto: Kagi publica ambos proyectos en GitHub",
+      text: "Kagi libera bajo Apache 2.0 el código de Orion para Linux (WebKitGTK, GTK4) y Windows (C#/WinUI 3, WebKit y Blink vía CEF), pero no continuará el desarrollo: el mantenimiento pasa a la comunidad. En Linux hay Flatpak 0.4.3 beta (Kagi desaconseja usarlo como navegador principal); en Windows hay que compilar desde GitHub. Siguen pendientes sincronización en la nube y otras funciones; Kagi se centra en macOS e iOS.",
+      image:
+        "https://imagenes.computerhoy.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/27/6b09924f704430-56903220.png",
+      url: "https://computerhoy.20minutos.es/software/navegador-orion-para-linux-windows-ya-es-oficialmente-codigo-abierto-kagi-publica-ambos-proyectos-github_7066691_0.html",
+    },
+    {
       publishedAt: "2026-11-30T08:40",
       title:
         "Detectan una nueva vulnerabilidad NFS2ROOT de Linux que puede permitir que los atacantes remotos logren acceso como administrador",
