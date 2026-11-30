@@ -233,6 +233,15 @@ window.MYWEB_DATA = {
   // Formato reciente: titular + imagen de portada del artículo (ancho del bloque). `text` opcional (búsqueda / respaldo).
   news: [
     {
+      publishedAt: "2026-11-30T09:00",
+      title:
+        "Euro-Office, la alternativa europea a Microsoft Office, se enfrenta a ONLYOFFICE por utilizar su tecnología",
+      text: "ONLYOFFICE acusa a Nextcloud, IONOS y socios de Euro-Office de un fork que no respetaría condiciones adicionales de la AGPLv3 (marcas y créditos). Nextcloud sostiene que la bifurcación es legítima en software libre. Euro-Office ofrece escritorio (Windows, macOS, Linux), formatos Microsoft/ODF, PDF, firmas y colaboración vía Nextcloud; el código está en GitHub bajo AGPLv3. No hay acuerdo definitivo público entre las partes.",
+      image:
+        "https://imagenes.computerhoy.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/19/6afee289568a74-70937860.jpeg",
+      url: "https://computerhoy.20minutos.es/tecnologia/euro-office-alternativa-europea-microsoft-office-enfrenta-onlyoffice-utilizar-tecnologia_7063171_0.html",
+    },
+    {
       publishedAt: "2026-11-30T08:55",
       title:
         "Tu próximo móvil Android podría venir infectado de fábrica: descubren un malware imposible de borrar",
