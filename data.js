@@ -233,6 +233,15 @@ window.MYWEB_DATA = {
   // Formato reciente: titular + imagen de portada del artículo (ancho del bloque). `text` opcional (búsqueda / respaldo).
   news: [
     {
+      publishedAt: "2026-11-30T08:50",
+      title:
+        "Hackers utilizan una inteligencia artificial para descubrir una vulnerabilidad desconocida y conseguir acceso total a un servidor en solo 11 minutos",
+      text: "Amazon Threat Intelligence documenta una campaña (8–10 sept.) con agentes autónomos sobre la plataforma Cairn que hallaron un día cero en una app de código abierto de imágenes médicas (MONAI Label) y comprometieron un servidor universitario en ~11 minutos. Atribución moderada a un actor vinculado a China; otras operaciones fallaron. MONAI ya corrigió el código. Recomiendan limitar exposición, autenticación, mínimo privilegio y detección/respuesta supervisada.",
+      image:
+        "https://imagenes.computerhoy.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/27/6b0959f6a61f56-64114805.jpeg",
+      url: "https://computerhoy.20minutos.es/ciberseguridad/hackers-utilizan-una-inteligencia-artificial-para-descubrir-una-vulnerabilidad-desconocida-conseguir-acceso-total-un-servidor-solo-11-minutos_7066629_0.html",
+    },
+    {
       publishedAt: "2026-11-30T08:45",
       title:
         "El navegador Orion para Linux y Windows ya es oficialmente de código abierto: Kagi publica ambos proyectos en GitHub",
