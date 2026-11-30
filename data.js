@@ -233,6 +233,15 @@ window.MYWEB_DATA = {
   // Formato reciente: titular + imagen de portada del artículo (ancho del bloque). `text` opcional (búsqueda / respaldo).
   news: [
     {
+      publishedAt: "2026-11-30T08:40",
+      title:
+        "Detectan una nueva vulnerabilidad NFS2ROOT de Linux que puede permitir que los atacantes remotos logren acceso como administrador",
+      text: "CVE-2026-99362 (NFS2ROOT), hallada por ANSSI y documentada por OpenSec, afecta al kernel Linux desde la 3.16 (2014): un fallo en NFS permite a un atacante remoto obtener root sin contraseña si el servidor usa NFS 4.1/4.2 y el puerto TCP 2049 está expuesto. No hay explotación activa confirmada; conviene aplicar parches y no exponer NFS a internet.",
+      image:
+        "https://imagenes.computerhoy.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/05/08/69fd8cb11d8db5-13460661.png",
+      url: "https://computerhoy.20minutos.es/software/detectan-una-nueva-vulnerabilidad-nfs2root-linux-que-puede-permitir-que-los-atacantes-remotos-logren-acceso-como-administrador_7066537_0.html",
+    },
+    {
       publishedAt: "2026-11-25T08:50",
       title:
         "La IA ya no necesita que un programador revise su trabajo: Claude empieza a aprobar su propio código",
