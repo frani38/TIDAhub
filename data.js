@@ -233,6 +233,15 @@ window.MYWEB_DATA = {
   // Formato reciente: titular + imagen de portada del artículo (ancho del bloque). `text` opcional (búsqueda / respaldo).
   news: [
     {
+      publishedAt: "2026-11-30T08:55",
+      title:
+        "Tu próximo móvil Android podría venir infectado de fábrica: descubren un malware imposible de borrar",
+      text: "Kaspersky detecta Keenadu, una puerta trasera preinstalada en el firmware de más de 220.000 Android vendidos en los diez primeros meses de 2026 (con Triada, el 88% del malware de fábrica en los casos afectados). Puede instalar más malware, fraude publicitario y permanecer inactivo ~2,5 meses; al vivir en una partición de firmware es casi imposible de borrar con antivirus o reinstalar el sistema. Origen probable: cadena de suministro; en empresas, auditar terminales antes de compras masivas.",
+      image:
+        "https://imagenes.computerhoy.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/27/6b09cfe93765c4-85035965.jpeg",
+      url: "https://computerhoy.20minutos.es/ciberseguridad/tu-proximo-movil-android-podria-venir-infectado-fabrica-descubren-un-malware-imposible-borrar_7066800_0.html",
+    },
+    {
       publishedAt: "2026-11-30T08:50",
       title:
         "Hackers utilizan una inteligencia artificial para descubrir una vulnerabilidad desconocida y conseguir acceso total a un servidor en solo 11 minutos",
