@@ -11,8 +11,8 @@ window.MYWEB_DATA = {
     El pie muestra "v" + version al cargar.
   */
   siteMeta: {
-    version: "1.11.75",
-    updated: "2026-11-20",
+    version: "1.11.76",
+    updated: "2026-12-01",
     assetBust: "",
     /* Temporal: lazo negro (marca de agua) en INICIO. Pon false para quitarlo. */
     mourningRibbon: false,

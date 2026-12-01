@@ -6423,6 +6423,14 @@ body.ai-assist-page .privacy-stack {
     inset: 0;
     pointer-events: none;
     overflow: hidden;
+    /*
+      En móvil el bloque es ancho y alto (contenido): `cover` escala el PCB
+      hasta llenar la altura y se ve agrandado. Misma densidad que el panel
+      estrecho de escritorio (~ancho de búsqueda).
+    */
+    background-size: calc(var(--quick-search-track-w) + 1rem) auto;
+    background-repeat: repeat;
+    background-position: top center;
   }
 
   /* HISTÓRICO: sin min-height de viewport ni hueco reservado a panel 400px */
