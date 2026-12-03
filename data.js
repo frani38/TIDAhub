@@ -233,6 +233,15 @@ window.MYWEB_DATA = {
   // Formato reciente: titular + imagen de portada del artículo (ancho del bloque). `text` opcional (búsqueda / respaldo).
   news: [
     {
+      publishedAt: "2026-12-03T09:15",
+      title:
+        'Las realidades separadas de Nikola Tesla (1856-1943) y Mónico Sánchez (1880-1961), el "Tesla manchego": 1.970 km en línea recta separan Croacia con un pueblo de Ciudad Real antes de coincidir en Nueva York',
+      text: "Paralelismo entre Tesla (Smiljan) y Mónico Sánchez (Piedrabuena): ambos consolidaron su obra en Nueva York. Tesla impulsó la CA, motores de inducción y la bobina que lleva su nombre; Sánchez, el «Tesla manchego», creó un generador portátil de alta frecuencia (~10 kg) para rayos X y electroterapia, con fábrica en Piedrabuena y aparatos usados en la I Guerra Mundial. Parte de su legado está en el MUNCYT; avanza un museo dedicado (previsto ~2027).",
+      image:
+        "https://imagenes.computerhoy.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/02/6b1065bb05f488-51299807.png",
+      url: "https://computerhoy.20minutos.es/tecnologia/las-realidades-separadas-nikola-tesla-1856-1943-monico-sanchez-1880-1961-tesla-manchego-1-970-km-linea-recta-separan-croacia-con-un-pueblo-ciudad-real-antes-coincidir-nueva-york_7068638_0.html",
+    },
+    {
       publishedAt: "2026-12-03T09:10",
       title:
         "La IA fusiona cuatro vulnerabilidades de Linux aparentemente inofensivas y crea una peligrosa brecha de seguridad",
