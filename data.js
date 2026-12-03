@@ -233,6 +233,15 @@ window.MYWEB_DATA = {
   // Formato reciente: titular + imagen de portada del artículo (ancho del bloque). `text` opcional (búsqueda / respaldo).
   news: [
     {
+      publishedAt: "2026-12-03T09:10",
+      title:
+        "La IA fusiona cuatro vulnerabilidades de Linux aparentemente inofensivas y crea una peligrosa brecha de seguridad",
+      text: "Adronite (con Claude Haiku 4.5) encadena cuatro fallos no críticos del componente ksmbd (SMB en el kernel Linux, desde 2021) para montar una puerta trasera de control remoto en menos de 10 minutos y por menos de 1 $. Ya hay parches en el kernel; sistemas potencialmente expuestos incluyen infraestructuras sensibles y routers. El trabajo manual equivalente, según los investigadores, habría llevado meses.",
+      image:
+        "https://imagenes.computerhoy.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/02/6b0ff7c31d6a73-25328833.png",
+      url: "https://computerhoy.20minutos.es/ciberseguridad/ia-fusiona-cuatro-vulnerabilidades-linux-aparentemente-inofensivas-crea-una-peligrosa-brecha-seguridad_7068503_0.html",
+    },
+    {
       publishedAt: "2026-11-30T09:05",
       title:
         "Cuidado con los fondos de pantalla en Windows 11: pueden esconder malware y hasta leer tus correos",
