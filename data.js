@@ -233,6 +233,15 @@ window.MYWEB_DATA = {
   // Formato reciente: titular + imagen de portada del artículo (ancho del bloque). `text` opcional (búsqueda / respaldo).
   news: [
     {
+      publishedAt: "2026-12-04T10:15",
+      title:
+        "Cloudflare adelanta a 2027 su transición completa a la criptografía post-cuántica",
+      text: "Cloudflare mueve de 2029 a 2027 el objetivo de ser totalmente post-cuántica: el 73% de las conexiones de navegador a su red ya usan cifrado PQ. Motivos: ordenadores cuánticos y avances matemáticos acelerados por IA; aviso conjunto de NSA, CISA y la oficina nacional de ciberseguridad de EE.UU. Priorizan cifrado frente a autenticación (riesgo «harvest now, decrypt later»). Hitos: soporte PQ en 2026, certificados Merkle Tree (MTC) en 1T2027 y productos/infraestructura 100% PQ a finales de 2027.",
+      image:
+        "https://www.redeszone.net/app/uploads-redeszone.net/2026/12/ilustracion-isometrica-infraestructura-red-digital-gran-escudo.jpg",
+      url: "https://www.redeszone.net/noticias/seguridad/cloudflare-criptografia-post-cuantica-2027/",
+    },
+    {
       publishedAt: "2026-12-03T09:15",
       title:
         'Las realidades separadas de Nikola Tesla (1856-1943) y Mónico Sánchez (1880-1961), el "Tesla manchego": 1.970 km en línea recta separan Croacia con un pueblo de Ciudad Real antes de coincidir en Nueva York',
