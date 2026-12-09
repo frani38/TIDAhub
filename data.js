@@ -233,6 +233,15 @@ window.MYWEB_DATA = {
   // Formato reciente: titular + imagen de portada del artículo (ancho del bloque). `text` opcional (búsqueda / respaldo).
   news: [
     {
+      publishedAt: "2026-12-09T08:45",
+      title:
+        "¡Cuidado si utilizas 7-Zip en Linux! Descubren seis fallos de seguridad que podrían poner en peligro los datos de tu ordenador",
+      text: "Sujit Jaunjal (OSS-Security) documenta seis vulnerabilidades en 7-Zip/p7zip antiguos (p. ej. p7zip 16.02 y derivados) al procesar SquashFS, Qcow, DMG, VHD, HFS+ y PE: corrupción de memoria, bloqueos o fuga de datos; algunas se activan solo al inspeccionar el archivo. No se ha demostrado RCE. 7-Zip 24.05+ las corrige (oficial actual ~26.06); Ubuntu/Fedora/openSUSE pueden seguir afectados según paquete; Debian 11/12 ya parcheados. Actualizar y evitar archivos desconocidos.",
+      image:
+        "https://imagenes.computerhoy.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/08/6b1842a1e6d5d0-95249257.png",
+      url: "https://computerhoy.20minutos.es/ciberseguridad/cuidado-si-utilizas-7-zip-linux-descubren-seis-fallos-seguridad-que-podrian-poner-peligro-los-datos-tu-ordenador_7070867_0.html",
+    },
+    {
       publishedAt: "2026-12-04T10:15",
       title:
         "Cloudflare adelanta a 2027 su transición completa a la criptografía post-cuántica",
