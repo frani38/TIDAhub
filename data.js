@@ -233,6 +233,15 @@ window.MYWEB_DATA = {
   // Formato reciente: titular + imagen de portada del artículo (ancho del bloque). `text` opcional (búsqueda / respaldo).
   news: [
     {
+      publishedAt: "2026-12-14T13:15",
+      title:
+        "Una vulnerabilidad crítica en TeamViewer permite la ejecución remota sin contraseña: así te proteges ya mismo",
+      text: "Softzone recoge el aviso de cve.now sobre CVE-2026-125690 (CVSS 10.0) en TeamViewer Full Client: un atacante puede ejecutar código en remoto sin iniciar sesión y tomar el control del equipo. El fabricante ya distribuye parches; versiones citadas: 15.84.7 y 15.84.325 (hay más ramas corregidas). Conviene comprobar la versión instalada y actualizar por canales oficiales; si no se usa, desinstalar reduce la superficie. El aviso no menciona exploits públicos ni explotación activa.",
+      image:
+        "https://www.softzone.es/app/uploads-softzone.es/2025/09/ataque-ddos-hacker.jpg",
+      url: "https://www.softzone.es/noticias/seguridad/vulnerabilidad-teamviewer-cve-2026-125690/",
+    },
+    {
       publishedAt: "2026-12-09T08:45",
       title:
         "¡Cuidado si utilizas 7-Zip en Linux! Descubren seis fallos de seguridad que podrían poner en peligro los datos de tu ordenador",
