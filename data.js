@@ -233,6 +233,15 @@ window.MYWEB_DATA = {
   // Formato reciente: titular + imagen de portada del artículo (ancho del bloque). `text` opcional (búsqueda / respaldo).
   news: [
     {
+      publishedAt: "2026-12-15T08:35",
+      title:
+        "Ubuntu Linux se convierte en la primera distro en activar protecciones contra ataques cuánticos",
+      text: "Canonical publica un PPA experimental con OpenSSL 3.5 para Ubuntu 24.04 LTS: la primera distro con esta vía de pruebas de criptografía poscuántica. Incluye algoritmos NIST (ML-KEM, ML-DSA y SLH-DSA) y el intercambio híbrido X25519MLKEM768 por defecto en TLS 1.3, frente a ataques «cosechar ahora, descifrar después». No está recomendado para producción. La hoja de ruta prevé ampliar el PPA (OpenSSH 10, GnuTLS) en unos seis meses y luego backports a 24.04 y 22.04; no hay fecha de disponibilidad general.",
+      image:
+        "https://imagenes.computerhoy.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/14/6b204c99f047f5-41434280.jpeg",
+      url: "https://computerhoy.20minutos.es/software/ubuntu-linux-se-convierte-primera-distro-activar-protecciones-contra-ataques-cuanticos_7073095_0.html",
+    },
+    {
       publishedAt: "2026-12-14T13:15",
       title:
         "Una vulnerabilidad crítica en TeamViewer permite la ejecución remota sin contraseña: así te proteges ya mismo",
