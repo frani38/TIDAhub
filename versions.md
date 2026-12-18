@@ -1,6 +1,6 @@
 Historial de versiones — T·I·D·A hub
 
-Registro de modificaciones y mejoras desde la publicación inicial (**1.0**) hasta la versión actual del pie (`data.js` → `siteMeta.version`, hoy **1.11.77**).
+Registro de modificaciones y mejoras desde la publicación inicial (**1.0**) hasta la versión actual del pie (`data.js` → `siteMeta.version`, hoy **1.11.78**).
 
 Formato: **MAJOR.MINOR.PATCH** (desde 1.1.0). Fuente de verdad: `data.js`. Documentación alineada en `README.md`, `github_TIDAhub.md`, `content/README.md` e `#_Informe/Informe_MyWeb.tex`.
 
@@ -1350,6 +1350,10 @@ Cambios publicados en `main` tras 1.0 y consolidados conceptualmente en la líne
 
 - INICIO: el texto de bienvenida queda un poco más estrecho y centrado en su columna, con más aire respecto a NOTICIAS. El panel de noticias ya no proyecta sombra gris sobre ese fondo.
 
+## 1.11.78
+
+- INICIO: el texto de bienvenida queda centrado entre el borde izquierdo de la ventana y el panel de noticias, con la misma separación a ambos lados.
+
 ---
 
 ## Convención (recordatorio)
@@ -1611,5 +1615,6 @@ Nota: **1.1.16** y **1.1.17** fueron bumps por contenido; **1.5.1** fue el últi
 | **1.11.75** | Hashes de sección = nombres del menú |
 | **1.11.76** | NOTICIAS móvil: escala PCB como escritorio |
 | **1.11.77** | INICIO: bienvenida más estrecha; sin sombra gris de NOTICIAS |
+| **1.11.78** | INICIO: misma separación a ventana y a NOTICIAS |
 
 Nota (docs, sin bump): informe LaTeX y `*.md` alineados a **1.11.58** (NOTICIAS titular+imagen, WebP, hub BC/BD).

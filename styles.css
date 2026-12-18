@@ -2803,13 +2803,14 @@ a.year-result-title-link:hover {
   position: relative;
   min-width: 0;
   /*
-    Centrado en la columna de bienvenida (a la izquierda de NOTICIAS).
-    5rem de margen simétrico: un poco más de aire con el panel, sin partir el cierre.
+    Mismo hueco al borde izquierdo de la ventana y al panel NOTICIAS.
+    La columna empieza 1rem más adentro (.app); por eso el margen izquierdo
+    es 0.5rem menor que el derecho. Ancho útil: 100% − 5rem.
   */
-  width: 100%;
-  max-width: calc(100% - 5rem);
-  margin-left: auto;
-  margin-right: auto;
+  width: auto;
+  max-width: none;
+  margin-left: 2rem;
+  margin-right: 3rem;
   padding: 0;
   box-sizing: border-box;
 }
@@ -6374,6 +6375,8 @@ body.ai-assist-page .privacy-stack {
 
   .welcome-copy {
     max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
     padding: 0 0.35rem;
   }
 
