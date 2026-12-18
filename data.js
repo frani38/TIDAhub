@@ -233,6 +233,15 @@ window.MYWEB_DATA = {
   // Formato reciente: titular + imagen de portada del artículo (ancho del bloque). `text` opcional (búsqueda / respaldo).
   news: [
     {
+      publishedAt: "2026-12-18T09:30",
+      title:
+        "La Comisión Europea multa a TikTok con 1.910 millones de euros por el diseño adictivo de su aplicación",
+      text: "Bruselas multa a TikTok con 1.910 millones por incumplir la DSA (arts. 34 y 35): no evaluó con suficiente cuidado el efecto de su diseño sobre el bienestar ni tomó medidas eficaces. Señala el desplazamiento infinito, la reproducción automática, los vídeos cortos y las recomendaciones (189 millones de usuarios en la UE). Pide desactivar el scroll infinito, pausas reales y bloquear el uso nocturno de menores. El plan de acción vence a finales de mayo de 2027; no hay fecha para que los usuarios vean los cambios. TikTok recurrirá.",
+      image:
+        "https://www.muycomputerpro.com/wp-content/uploads/2026/12/MCPRO-tiktok-berlaymont-1000x600-1.jpg",
+      url: "https://www.muycomputerpro.com/2026/12/17/bruselas-multa-tiktok-diseno-adictivo-dsa",
+    },
+    {
       publishedAt: "2026-12-15T08:35",
       title:
         "Ubuntu Linux se convierte en la primera distro en activar protecciones contra ataques cuánticos",
