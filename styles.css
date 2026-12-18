@@ -2803,11 +2803,11 @@ a.year-result-title-link:hover {
   position: relative;
   min-width: 0;
   /*
-    Un poco de aire respecto al borde izquierdo y al panel NOTICIAS,
-    sin estrechar tanto como para partir la frase de cierre.
+    Centrado en la columna de bienvenida (a la izquierda de NOTICIAS).
+    5rem de margen simétrico: un poco más de aire con el panel, sin partir el cierre.
   */
   width: 100%;
-  max-width: calc(100% - 3.5rem);
+  max-width: calc(100% - 5rem);
   margin-left: auto;
   margin-right: auto;
   padding: 0;
@@ -2876,7 +2876,8 @@ a.year-result-title-link:hover {
     /* Suavizado extra para reducir banding */
     radial-gradient(1200px 900px at 40% 60%, rgba(255, 255, 255, 0.045) 0%, transparent 70%);
   border: 1px solid rgba(122, 162, 255, 0.22);
-  box-shadow: 0 10px 26px rgba(3, 8, 20, 0.22);
+  /* Sin sombra: el desenfoque teñía de gris la columna de bienvenida. */
+  box-shadow: none;
   /* Sin padding derecho: la barra de scroll queda al borde de la ventana. */
   padding: 0.95rem 0 1rem 0.95rem;
   box-sizing: border-box;
